@@ -1,5 +1,15 @@
 Welcome to the restaurant wiki!
 
+# Stack
+
+- IntelJIdea Community
+- JDK 21 Corretto
+
+![image](https://github.com/user-attachments/assets/ff697cac-a6b9-40c2-ac03-4681a6d2ca8c)
+
+![image](https://github.com/user-attachments/assets/2c16d483-b643-4c15-a675-30474b8667d7)
+ 
+
 # Project structure
 
 ![image](https://github.com/user-attachments/assets/1d5ad536-e8f5-46bf-964b-bc75a1da7f20)
