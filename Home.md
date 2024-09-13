@@ -14,6 +14,8 @@ Welcome to the restaurant wiki!
 
 ![image](https://github.com/user-attachments/assets/1d5ad536-e8f5-46bf-964b-bc75a1da7f20)
 
+![image](https://github.com/user-attachments/assets/098f3f7b-1d5d-4c30-b807-2e5fc44812d4)
+
 
 @ POM
 
