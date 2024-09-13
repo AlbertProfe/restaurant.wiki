@@ -54,3 +54,14 @@ Welcome to the restaurant wiki!
   </dependencies>
 </project>
 ```
+
+# Output
+
+```
+/home/albert/.jdks/corretto-21.0.4/bin/java -javaagent:/app/IDEA-C/lib/idea_rt.jar=43929:/app/IDEA-C/bin -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /home/albert/MyProjects/Sandbox/RestaurantJava/target/classes:/home/albert/.m2/repository/org/projectlombok/lombok/1.18.34/lombok-1.18.34.jar org.example.App
+table from o2: Table(name=Table 01, description=Table type Modern, qty=4, busy=false)
+Hello world!
+
+Process finished with exit code 0
+
+```
