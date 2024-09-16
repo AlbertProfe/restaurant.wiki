@@ -55,6 +55,11 @@ Welcome to the restaurant wiki!
 </project>
 ```
 
+# Data and Operations Flux
+
+![image](https://github.com/user-attachments/assets/4d6a458e-1430-44bf-bc80-3028a4de40c2)
+
+
 # Output
 
 ```
