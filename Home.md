@@ -59,6 +59,7 @@ Welcome to the restaurant wiki!
 
 ![image](https://github.com/user-attachments/assets/4d6a458e-1430-44bf-bc80-3028a4de40c2)
 
+![image](https://github.com/user-attachments/assets/bc8c9a50-ee5f-486a-9367-e0de98edf304)
 
 # Output
 
