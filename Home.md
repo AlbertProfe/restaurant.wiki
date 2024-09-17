@@ -61,6 +61,10 @@ Welcome to the restaurant wiki!
 
 ![image](https://github.com/user-attachments/assets/bc8c9a50-ee5f-486a-9367-e0de98edf304)
 
+# Commits
+
+[Commits master](https://github.com/AlbertProfe/restaurant/commits/master/)
+
 # Output
 
 ```
