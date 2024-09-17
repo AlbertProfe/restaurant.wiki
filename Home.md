@@ -65,6 +65,14 @@ Welcome to the restaurant wiki!
 
 [Commits master](https://github.com/AlbertProfe/restaurant/commits/master/)
 
+
+| Date | Commit Message | Author | Commit Link |
+|------|----------------|--------|-------------|
+| Sep 17, 2024 | calculateTotalPayment() implemented | AlbertProfe | [9364ecd](https://github.com/AlbertProfe/restaurant/commit/9364ecddd00376d57d8136c2e14213adf5505447) |
+| Sep 16, 2024 | calculateTotalPayment() methods, static and scope and hash | AlbertProfe | [4f36b6b](https://github.com/AlbertProfe/restaurant/commit/4f36b6b466f3c0f124dcb6344a36b7ee7faccd9d) |
+| Sep 13, 2024 | classes | AlbertProfe | [4e19008](https://github.com/AlbertProfe/restaurant/commit/4e1900863911b7a196f2e26fd15410d52a45966b) |
+| Sep 13, 2024 | create project | AlbertProfe | [e8abea1](https://github.com/AlbertProfe/restaurant/commit/e8abea1583be8e352a32ee2cdabc223c3dae880b) |
+
 # Output
 
 ```
