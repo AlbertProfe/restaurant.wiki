@@ -67,6 +67,8 @@ Welcome to the restaurant wiki!
 
 - [Order.java](https://github.com/AlbertProfe/restaurant/blob/master/src/main/java/org/example/model/Order.java)
 
+**Commit 9364ecd**
+
 ```java
 package org.example.model;
 
