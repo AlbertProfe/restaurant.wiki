@@ -12,12 +12,16 @@ Welcome to the restaurant wiki!
 
 # Project structure
 
+**Reference lab**
+
+- [Lab#SE04-1: healthyFood Restaurant, Core Model](https://albertprofe.dev/javase/selab4-1.html)
+
 ![image](https://github.com/user-attachments/assets/1d5ad536-e8f5-46bf-964b-bc75a1da7f20)
 
 ![image](https://github.com/user-attachments/assets/098f3f7b-1d5d-4c30-b807-2e5fc44812d4)
 
 
-@ POM
+## POM
 
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -54,6 +58,18 @@ Welcome to the restaurant wiki!
   </dependencies>
 </project>
 ```
+# Domains
+
+| Name         | Description                                                                                                                   | Why                                                                                               | Class/Commit                              |
+|--------------|-------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|--------------------------------------|
+| Controller   | Controls the flow of the application, handling user input and invoking appropriate manager methods.                           | Separates user interaction from business logic, promoting modularity and easier maintenance.     |             |
+| Manager      | Contains the business logic of the application, coordinating operations between different components and enforcing rules.     | Centralizes and encapsulates business rules, ensuring consistency and facilitating testing.     |  |
+| Model        | Represents domain entities and data structures used within the application, encapsulating their state and behavior.           | Provides a clear representation of the application's domain, promoting understanding and reuse. | [4e19008](https://github.com/AlbertProfe/restaurant/commit/4e1900863911b7a196f2e26fd15410d52a45966b) |
+| Repository   | Manages the persistence of domain objects, abstracting data storage and retrieval details, providing a clean data access layer. | Separates data access concerns from business logic, enabling flexibility and testability.       | [e8abea1](https://github.com/AlbertProfe/restaurant/commit/e8abea1583be8e352a32ee2cdabc223c3dae880b)  |
+| Utils        | Contains utility classes and methods providing common functionalities required across the application.                        | Encourages code reuse, reduces redundancy, and enhances maintainability.                        |              |
+| View         | Represents the user interface components of the application, presenting data to the user and capturing user interactions.    | Separates presentation logic from other components, improving maintainability and flexibility. |  |
+
+
 
 # Data and Operations Flux
 
