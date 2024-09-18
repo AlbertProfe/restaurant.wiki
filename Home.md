@@ -60,6 +60,51 @@ Welcome to the restaurant wiki!
   </dependencies>
 </project>
 ```
+# Core UML
+
+```mermaid
+classDiagram
+    class Menu {
+        -String name
+        -Double price
+        -String content
+        -boolean active
+        -boolean water
+    }
+
+    class Order {
+        -Date date
+        -String waiter
+        -int peopleQty
+        -double totalPayment
+        -boolean paid
+        -Table table
+        -ArrayList<Menu> menus
+        +calculateTotalPayment() double
+        -calculateIVA(double number) double
+    }
+
+    class Table {
+        -String name
+        -String description
+        -int qty
+        -boolean busy
+    }
+
+    class RestaurantDB {
+        -String name
+        -int size
+        -HashMap<String, Menu> menus
+        -HashMap<String, Order> orders
+        -HashMap<String, Table> tables
+    }
+
+    Order "1" --> "1" Table : has
+    Order "1" --> "0..*" Menu : contains
+    RestaurantDB "1" --> "0..*" Menu : stores
+    RestaurantDB "1" --> "0..*" Order : stores
+    RestaurantDB "1" --> "0..*" Table : stores
+```
 # Domains
 
 | Name         | Description                                                                                                                   | Why                                                                                               | Class/Commit                              |
