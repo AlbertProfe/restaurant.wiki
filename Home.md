@@ -115,7 +115,7 @@ classDiagram
 | Manager      | Contains the business logic of the application, coordinating operations between different components and enforcing rules.     | Centralizes and encapsulates business rules, ensuring consistency and facilitating testing.     |  |
 | Model        | Represents domain entities and data structures used within the application, encapsulating their state and behavior.           | Provides a clear representation of the application's domain, promoting understanding and reuse. | [4e19008](https://github.com/AlbertProfe/restaurant/commit/4e1900863911b7a196f2e26fd15410d52a45966b) |
 | Repository   | Manages the persistence of domain objects, abstracting data storage and retrieval details, providing a clean data access layer. | Separates data access concerns from business logic, enabling flexibility and testability.       | [e8abea1](https://github.com/AlbertProfe/restaurant/commit/e8abea1583be8e352a32ee2cdabc223c3dae880b)  |
-| Utils        | Contains utility classes and methods providing common functionalities required across the application.                        | Encourages code reuse, reduces redundancy, and enhances maintainability.                        |              |
+| Utils        | Contains utility classes and methods providing common functionalities required across the application.                        | Encourages code reuse, reduces redundancy, and enhances maintainability.                        |    [4b43597](https://github.com/AlbertProfe/restaurant/tree/4b435973247f5cfddfacda064b3989119743914a)          |
 | View         | Represents the user interface components of the application, presenting data to the user and capturing user interactions.    | Separates presentation logic from other components, improving maintainability and flexibility. |  |
 
 
@@ -220,4 +220,27 @@ Finish
 
 Process finished with exit code 0
 
+```
+
+## commit 4b43597
+
+```
+/home/albert/.jdks/corretto-21.0.4/bin/java -javaagent:/app/IDEA-C/lib/idea_rt.jar=45809:/app/IDEA-C/bin -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /home/albert/MyProjects/Sandbox/RestaurantJava/target/classes:/home/albert/.m2/repository/org/projectlombok/lombok/1.18.34/lombok-1.18.34.jar org.example.App
+
+Init
+
+Total to pay:48.4
+Order(date=Wed Sep 18 12:30:03 CEST 2024, waiter=Jazz, peopleQty=4, totalPayment=48.4, paid=false, table=Table(name=Table 01, description=Table type Modern, qty=4, busy=true), menus=[Menu(name=Menu Night, price=8.5, content=, active=true, water=true), Menu(name=Menu Night, price=8.5, content=, active=true, water=true), Menu(name=Menu Vegan, price=10.5, content=, active=true, water=true), Menu(name=Menu Kids, price=12.5, content=, active=true, water=true)])
+Order(date=Wed Sep 18 12:30:03 CEST 2024, waiter=Jazz, peopleQty=4, totalPayment=48.4, paid=true, table=Table(name=Table 01, description=Table type Modern, qty=4, busy=true), menus=[Menu(name=Menu Night, price=8.5, content=, active=true, water=true), Menu(name=Menu Night, price=8.5, content=, active=true, water=true), Menu(name=Menu Vegan, price=10.5, content=, active=true, water=true), Menu(name=Menu Kids, price=12.5, content=, active=true, water=true)])
+Table status (Table 01):false
+
+
+Available tables:
+
+Table 05
+Table 03
+Table 04
+Table 02
+
+Finish
 ```
