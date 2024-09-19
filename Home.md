@@ -41,7 +41,7 @@ It includes methods to calculate the total payment with VAT (IVA in Spanish).
 
 ## 5. Table and Menu
 
-These classes are not shown in the provided code but are referenced and used throughout the application to represent restaurant tables and menu items.
+These classes are used throughout the application to represent restaurant tables and menu items.
 
 ## Application Flow
 
@@ -53,7 +53,7 @@ These classes are not shown in the provided code but are referenced and used thr
    - Marks the order as paid and the table as not busy
 4. Prints the status of available tables
 
-This app demonstrates basic object-oriented programming concepts, data management using HashMaps, and simple restaurant operations like order creation and payment calculation. It serves as a good starting point for a more comprehensive restaurant management system.
+This app demonstrates basic object-oriented programming concepts, data management using `HashMaps`, and simple restaurant operations like order creation and payment calculation. It serves as a good starting point for a more comprehensive restaurant management system.
 
 # Stack
 
