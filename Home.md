@@ -1,5 +1,60 @@
 Welcome to the restaurant wiki!
 
+# Summary: Restaurant Management System
+
+This Java application is a simple restaurant management system. Here's a breakdown of its main components and functionality:
+
+## 1. Main Application (App.java)
+
+The main class initializes the application by:
+- Creating a `RestaurantDB` object
+- Using utility methods to set up fake data
+- Testing the system
+
+## 2. RestaurantDB (RestaurantDB.java)
+
+This class serves as the central data repository for the restaurant:
+- Contains HashMaps to store menus, orders, and tables
+- Uses Lombok annotations (`@Data`, `@AllArgsConstructor`, `@NoArgsConstructor`) for automatic getter, setter, and constructor generation
+
+## 3. Utilities (Utilities.java)
+
+This class contains static methods for setting up test data and demonstrating system functionality:
+
+- `createFakeTables()`: Creates 5 sample tables and adds them to the RestaurantDB
+- `createFakeMenus()`: Creates 3 sample menus (Night, Vegan, Kids) and adds them to the RestaurantDB
+- `testOrder()`: Demonstrates creating an order, calculating the total payment, and updating table status
+- `printStatusTable()`: Prints a list of available (not busy) tables
+
+## 4. Order (Order.java)
+
+Represents a customer order, including:
+- Date
+- Waiter
+- Number of people
+- Total payment
+- Payment status
+- Associated table
+- List of menus ordered
+
+It includes methods to calculate the total payment with VAT (IVA in Spanish).
+
+## 5. Table and Menu
+
+These classes are not shown in the provided code but are referenced and used throughout the application to represent restaurant tables and menu items.
+
+## Application Flow
+
+1. Initializes the RestaurantDB
+2. Creates fake menus and tables
+3. Runs a test order:
+   - Creates an order with 4 menus
+   - Calculates and displays the total payment
+   - Marks the order as paid and the table as not busy
+4. Prints the status of available tables
+
+This app demonstrates basic object-oriented programming concepts, data management using HashMaps, and simple restaurant operations like order creation and payment calculation. It serves as a good starting point for a more comprehensive restaurant management system.
+
 # Stack
 
 - IntelJIdea Community
