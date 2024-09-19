@@ -334,7 +334,8 @@ public class Utilities {
 
 | Version | Date | Commit Message | Author | Commit Link |
 |------|------|----------------|--------|-------------|
-| v0.2.1 | Sep 18, 2024 | testOrder() and printStatusTable() in Utilities | AlbertProfe |     [4b43597](https://github.com/AlbertProfe/restaurant/commit/4b435973247f5cfddfacda064b3989119743914a) |
+| v0.4 | Sep 19, 2024 |  [managers domain created and testOrder() to manager](https://github.com/AlbertProfe/restaurant/commit/4bf6ce5e19dbdd1b48bb9179bea8c914ba4f44a3)  | AlbertProfe |     [4bf6ce5](https://github.com/AlbertProfe/restaurant/tree/4bf6ce5e19dbdd1b48bb9179bea8c914ba4f44a3) |
+| v0.3 | Sep 19, 2024 | [controller domain implemented with testOrder() and printStatusTable()](https://github.com/AlbertProfe/restaurant/commit/7d2a30be28eebb0b3aebe9f5402c0f19ebb6c079) | AlbertProfe |     [7d2a30b](https://github.com/AlbertProfe/restaurant/tree/7d2a30be28eebb0b3aebe9f5402c0f19ebb6c079) |
 | v0.2 | Sep 18, 2024 | starting with DDD: utils, model, repo (HashMap, restaurantDB) | AlbertProfe | [e50a5a](https://github.com/AlbertProfe/restaurant/commit/e50a5af2f698da42ef0727d6f253ee034bb1df88) |
 | v0.1.1 | Sep 17, 2024 | calculateTotalPayment() implemented | AlbertProfe | [9364ecd](https://github.com/AlbertProfe/restaurant/commit/9364ecddd00376d57d8136c2e14213adf5505447) |
 | v0.1 | Sep 16, 2024 | calculateTotalPayment() methods, static and scope and hash | AlbertProfe | [4f36b6b](https://github.com/AlbertProfe/restaurant/commit/4f36b6b466f3c0f124dcb6344a36b7ee7faccd9d) |
