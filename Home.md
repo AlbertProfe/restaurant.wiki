@@ -206,8 +206,8 @@ public class Utilities {
         Table t3 = new Table("Table 03", "Table type Modern", 2, false);
         Table t4 = new Table("Table 04", "Table type Modern", 4, false);
         Table t5 = new Table("Table 05", "Table type Modern", 4, false);
+        
         //save tables to r1.tables HashMap tables
-
         r1.getTables().put("TABLE-01", t1);
         r1.getTables().put("TABLE-02", t2);
         r1.getTables().put("TABLE-03", t3);
@@ -253,7 +253,6 @@ public class Utilities {
                 r1.getTables().get("TABLE-01").getName() +
                 "):" + r1.getTables().get("TABLE-01").isBusy());
 
-
     }
 
     public static void printStatusTable(RestaurantDB r1) {
@@ -266,12 +265,6 @@ public class Utilities {
                 System.out.println(t.getName());
             }
         }
-        //for each tables hash
-        // if table BUSY is available  PRINT
-        //
-
-
-
     }
 
 }
