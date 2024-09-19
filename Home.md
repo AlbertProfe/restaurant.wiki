@@ -4,20 +4,20 @@ Welcome to the restaurant wiki!
 
 This Java application is a simple restaurant management system. Here's a breakdown of its main components and functionality:
 
-## 1. Main Application (App.java)
+**Main Application (App.java)**
 
 The main class initializes the application by:
 - Creating a `RestaurantDB` object
 - Using utility methods to set up fake data
 - Testing the system
 
-## 2. RestaurantDB (RestaurantDB.java)
+**RestaurantDB (RestaurantDB.java)**
 
 This class serves as the central data repository for the restaurant:
 - Contains HashMaps to store menus, orders, and tables
 - Uses Lombok annotations (`@Data`, `@AllArgsConstructor`, `@NoArgsConstructor`) for automatic getter, setter, and constructor generation
 
-## 3. Utilities (Utilities.java)
+**Utilities (Utilities.java)**
 
 This class contains static methods for setting up test data and demonstrating system functionality:
 
@@ -26,7 +26,7 @@ This class contains static methods for setting up test data and demonstrating sy
 - `testOrder()`: Demonstrates creating an order, calculating the total payment, and updating table status
 - `printStatusTable()`: Prints a list of available (not busy) tables
 
-## 4. Order (Order.java)
+**Order (Order.java)**
 
 Represents a customer order, including:
 - Date
@@ -39,11 +39,11 @@ Represents a customer order, including:
 
 It includes methods to calculate the total payment with VAT (IVA in Spanish).
 
-## 5. Table and Menu
+**Table and Menu**
 
 These classes are used throughout the application to represent restaurant tables and menu items.
 
-## Application Flow
+**Application Flow**
 
 1. Initializes the RestaurantDB
 2. Creates fake menus and tables
