@@ -394,3 +394,42 @@ Table 02
 
 Finish
 ```
+
+
+@@ commit 4bf6ce5
+
+```java
+/home/albert/.jdks/corretto-21.0.4/bin/java -javaagent:/app/IDEA-C/lib/idea_rt.jar=33697:/app/IDEA-C/bin -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /home/albert/MyProjects/Sandbox/RestaurantJava/target/classes:/home/albert/.m2/repository/org/projectlombok/lombok/1.18.34/lombok-1.18.34.jar org.example.App
+
+Init
+
+Main Menu
+-------------
+
+0-Quit
+1-Create Order
+2-List Tables
+3-Pay
+4-Admin
+Option? 
+1
+Total to pay:48.4
+Order(date=Thu Sep 19 13:05:27 CEST 2024, waiter=Jazz, peopleQty=4, totalPayment=48.4, paid=false, table=Table(name=Table 01, description=Table type Modern, qty=4, busy=true), menus=[Menu(name=Menu Night, price=8.5, content=, active=true, water=true), Menu(name=Menu Night, price=8.5, content=, active=true, water=true), Menu(name=Menu Vegan, price=10.5, content=, active=true, water=true), Menu(name=Menu Kids, price=12.5, content=, active=true, water=true)])
+Order(date=Thu Sep 19 13:05:27 CEST 2024, waiter=Jazz, peopleQty=4, totalPayment=48.4, paid=true, table=Table(name=Table 01, description=Table type Modern, qty=4, busy=true), menus=[Menu(name=Menu Night, price=8.5, content=, active=true, water=true), Menu(name=Menu Night, price=8.5, content=, active=true, water=true), Menu(name=Menu Vegan, price=10.5, content=, active=true, water=true), Menu(name=Menu Kids, price=12.5, content=, active=true, water=true)])
+Table status (Table 01):false
+Main Menu
+-------------
+
+0-Quit
+1-Create Order
+2-List Tables
+3-Pay
+4-Admin
+Option? 
+0
+
+Finish
+
+Process finished with exit code 0
+
+```
