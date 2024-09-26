@@ -343,6 +343,196 @@ public class Utilities {
 | v0.0.1 | Sep 13, 2024 | classes | AlbertProfe | [4e19008](https://github.com/AlbertProfe/restaurant/commit/4e1900863911b7a196f2e26fd15410d52a45966b) |
 | v0.0 | Sep 13, 2024 | create project | AlbertProfe | [e8abea1](https://github.com/AlbertProfe/restaurant/commit/e8abea1583be8e352a32ee2cdabc223c3dae880b) |
 
+# Test: JUnit and Mockito
+
+## Dependencies JUnit and Mockito
+
+- [dependency Mockito](https://mvnrepository.com/artifact/org.mockito/mockito-junit-jupiter/5.13.0)
+- [JUnit 5](https://junit.org/junit5/)
+- [Mockito](https://site.mockito.org/)
+
+**pom.xml**
+
+```xml
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>org.example</groupId>
+  <artifactId>RestaurantJava</artifactId>
+  <version>1.0-SNAPSHOT</version>
+  <packaging>jar</packaging>
+
+  <name>RestaurantJava</name>
+  <url>http://maven.apache.org</url>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+
+  <dependencies>
+    <!-- https://mvnrepository.com/artifact/org.projectlombok/lombok -->
+    <dependency>
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+      <version>1.18.34</version>
+    </dependency>
+
+    <!-- https://mvnrepository.com/artifact/org.mockito/mockito-junit-jupiter -->
+    <dependency>
+      <groupId>org.mockito</groupId>
+      <artifactId>mockito-junit-jupiter</artifactId>
+      <version>5.13.0</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>3.8.1</version>
+      <scope>test</scope>
+    </dependency>
+
+
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>4.12</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>RELEASE</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+</project>
+```
+## Test: CreateOrderTest.java
+
+```java
+package org.example;
+
+import org.example.manager.OrderManager;
+import org.example.model.Table;
+import org.example.model.Menu;
+import org.example.repository.RestaurantDB;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import org.mockito.Mock;
+import org.mockito.MockitoAnnotations;
+import java.util.*;
+
+import static org.junit.jupiter.api.Assertions.*;
+import static org.mockito.Mockito.*;
+
+class CreateOrderTest {
+
+    @Mock
+    private Scanner scanner;
+
+    private RestaurantDB restaurantDB;
+
+    @BeforeEach
+    void setUp() {
+        MockitoAnnotations.openMocks(this);
+        restaurantDB = new RestaurantDB();
+        restaurantDB.setName("Plaça Catalunya Restaurant");
+        restaurantDB.setSize(10);
+        createFakeMenus(restaurantDB);
+        createFakeTables(restaurantDB);
+    }
+
+    private void createFakeTables(RestaurantDB r1) {
+        Table t1 = new Table("Table 01", "Table type Modern", 4, false);
+        Table t2 = new Table("Table 02", "Table type Modern", 2, false);
+        Table t3 = new Table("Table 03", "Table type Modern", 2, false);
+        Table t4 = new Table("Table 04", "Table type Modern", 4, false);
+        Table t5 = new Table("Table 05", "Table type Modern", 4, false);
+
+        r1.getTables().put("TABLE-01", t1);
+        r1.getTables().put("TABLE-02", t2);
+        r1.getTables().put("TABLE-03", t3);
+        r1.getTables().put("TABLE-04", t4);
+        r1.getTables().put("TABLE-05", t5);
+    }
+
+    private void createFakeMenus(RestaurantDB r1) {
+        Menu m1 = new Menu("Menu Night", 8.5, "", true, true);
+        Menu m2 = new Menu("Menu Vegan", 10.5, "", true, true);
+        Menu m3 = new Menu("Menu Kids", 12.5, "", true, true);
+
+        r1.getMenus().put("MENU-NIG", m1);
+        r1.getMenus().put("MENU-VEG", m2);
+        r1.getMenus().put("MENU-KID", m3);
+    }
+
+    @Test
+    void testCreateOrderSuccessful() {
+        // Arrange
+        when(scanner.nextLine()).thenReturn( "Joan", "2", "TABLE-01", "MENU-NIG", "MENU-NIG", "MENU-NIG", "0");
+
+        // Act
+        boolean result = OrderManager.createOrder(scanner, restaurantDB);
+
+        // Assert
+        assertTrue(result);
+        assertEquals(1, restaurantDB.getOrders().size());
+        assertTrue(restaurantDB.getTables().get("TABLE-01").isBusy());
+    }
+
+    @Test
+    void testCreateOrderFilled() {
+        // Arrange
+        when(scanner.nextLine()).thenReturn("Joan", "2", "TABLE-01", "MENU-NIG", "MENU-NIG", "MENU-NIG", "0");
+
+        // Act
+        boolean result = OrderManager.createOrder(scanner, restaurantDB);
+
+        // Assert
+        assertTrue(result);
+        //assertEquals(2, restaurantDB.getOrders().size());
+        assertNotEquals(2, restaurantDB.getOrders().size());
+        assertTrue(restaurantDB.getTables().get("TABLE-01").isBusy());
+    }
+
+    @Test
+    void testCreateOrderInvalidPeopleQuantity() {
+        // Arrange
+        when(scanner.nextLine()).thenReturn("Joan", "-1", "2", "TABLE-02", "MENU-VEG", "0");
+
+        // Act
+        boolean result = OrderManager.createOrder(scanner, restaurantDB);
+
+        // Assert
+        assertTrue(result);
+        assertEquals(1, restaurantDB.getOrders().size());
+        assertTrue(restaurantDB.getTables().get("TABLE-02").isBusy());
+    }
+
+    // be careful with this test there is a infinite loop
+    @Test
+    void testCreateOrderNoTableAvailableloop() {
+        // Arrange
+        when(scanner.nextLine()).thenReturn("Joan", "2");
+        // Set all tables as busy
+        for (Table table : restaurantDB.getTables().values()) {
+            table.setBusy(true);
+        }
+
+        // Act
+        boolean result = OrderManager.createOrder(scanner, restaurantDB);
+
+        // Assert
+        assertFalse(result);
+        assertTrue(restaurantDB.getOrders().isEmpty());
+    }
+
+
+
+}
+
+```
 # Output
 
 ## Commit 4e19008
