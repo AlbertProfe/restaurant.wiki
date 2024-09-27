@@ -622,7 +622,7 @@ class CreateOrderTest {
     - Example: `assertThrowsExactly(NumberFormatException.class, () -> Integer.parseInt("One"))`
 
 
-# Output
+# Output Console
 
 ## Commit 4e19008
 
