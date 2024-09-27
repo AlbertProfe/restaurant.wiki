@@ -328,6 +328,8 @@ public class Utilities {
 }
 ```
 
+
+
 # Commits
 
 [Commits master](https://github.com/AlbertProfe/restaurant/commits/master/)
@@ -533,6 +535,90 @@ class CreateOrderTest {
 }
 
 ```
+
+## 20 Most Relevant **JUnit Assert Methods**
+
+1. **assertEquals**
+   - Checks if two values are equal
+   - Example: `assertEquals(expected, actual)`
+
+2. **assertNotEquals**
+   - Checks if two values are not equal
+   - Example: `assertNotEquals(unexpected, actual)`
+
+3. **assertTrue**
+   - Checks if a condition is true
+   - Example: `assertTrue(someBoolean)`
+
+4. **assertFalse**
+   - Checks if a condition is false
+   - Example: `assertFalse(someBoolean)`
+
+5. **assertNull**
+   - Checks if an object is null
+   - Example: `assertNull(someObject)`
+
+6. **assertNotNull**
+   - Checks if an object is not null
+   - Example: `assertNotNull(someObject)`
+
+7. **assertSame**
+   - Checks if two objects refer to the same object
+   - Example: `assertSame(expected, actual)`
+
+8. **assertNotSame**
+   - Checks if two objects do not refer to the same object
+   - Example: `assertNotSame(unexpected, actual)`
+
+9. **assertArrayEquals**
+   - Checks if two arrays are equal
+   - Example: `assertArrayEquals(expectedArray, actualArray)`
+
+10. **assertThrows**
+    - Checks if a certain exception is thrown
+    - Example: `assertThrows(ExpectedException.class, () -> { someMethod(); })`
+
+11. **assertDoesNotThrow**
+    - Checks that no exception is thrown
+    - Example: `assertDoesNotThrow(() -> { someMethod(); })`
+
+12. **assertAll**
+    - Groups multiple assertions
+    - Example: `assertAll("heading", () -> assertEquals(1, 1), () -> assertTrue(true))`
+
+13. **assertIterableEquals**
+    - Checks if two iterables are deeply equal
+    - Example: `assertIterableEquals(expectedIterable, actualIterable)`
+
+14. **assertLinesMatch**
+    - Checks if two lists of strings match
+    - Example: `assertLinesMatch(expectedLines, actualLines)`
+
+15. **assertTimeout**
+    - Checks if execution completes before timeout
+    - Example: `assertTimeout(Duration.ofMillis(100), () -> { someMethod(); })`
+
+16. **assertTimeoutPreemptively**
+    - Similar to assertTimeout, but interrupts execution if timeout is exceeded
+    - Example: `assertTimeoutPreemptively(Duration.ofMillis(100), () -> { someMethod(); })`
+
+17. **fail**
+    - Fails a test with the given message
+    - Example: `fail("This test should have failed")`
+
+18. **assertInstanceOf**
+    - Checks if an object is an instance of a specific class
+    - Example: `assertInstanceOf(ExpectedClass.class, actualObject)`
+
+19. **assertDoesNotThrow**
+    - Asserts that execution of the supplied executable does not throw any kind of exception
+    - Example: `assertDoesNotThrow(() -> someMethodThatShouldNotThrow())`
+
+20. **assertThrowsExactly**
+    - Asserts that execution of the supplied executable throws an exception of the expectedType and returns it
+    - Example: `assertThrowsExactly(NumberFormatException.class, () -> Integer.parseInt("One"))`
+
+
 # Output
 
 ## Commit 4e19008
